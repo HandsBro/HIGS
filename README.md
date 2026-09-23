@@ -1,6 +1,6 @@
 # HIGS
 
-HIGS is the framework for noisy interactive search. It simulates answers and response times from multiple workers, jointly estimates worker ability, node difficulty, and task difficulty with an expectation-maximization procedure, and selects queries using information gain.
+HIGS is a noise-aware framework for noisy interactive search. It jointly estimates worker ability, node difficulty, and task difficulty with an expectation-maximization procedure, and selects queries using information gain.
 
 ## Features
 
@@ -99,7 +99,7 @@ python3 main.py \
 ### Arguments
 
 | Argument | Default | Description |
-|---|---:|---|
+|:--|:---|:-:|
 | `--hierarchy` | `data/hierarchy.json` | Path to the hierarchy JSON file |
 | `--test-set` | `data/test_set.json` | Path to the target test-set JSON file |
 | `--gpu-id` | `0` | CUDA device index used when CUDA is available |
