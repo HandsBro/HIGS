@@ -19,11 +19,11 @@ class ExperimentConfig:
     anchor_pool_size: int = 50
     time_weight: float = 0.3
     max_selection: int = 80
-    max_tasks: int = 1000
+    max_tasks: int = 200 #1000
     worker_pool: tuple[float, ...] = (-2.0, 0.0, 3.0, -1.0, 1.0, -1.0, 1.0)
     alpha_prior_mean: float = 0.0
     beta_prior_mean: float = 1.0
-    em_batch_size_per_worker: int = 1000
+    em_batch_size_per_worker: int = 10000
     adam_iterations: int = 50
     adam_learning_rate: float = 0.05
     em_iterations: int = 10
