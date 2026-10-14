@@ -1,0 +1,25 @@
+{
+  "source_taxonomy": "../Amazon_hierarchy_final.json",
+  "sampling_strategy": "stratified_by_top_level_branch",
+  "top_level_branches": {
+    "Automotive": 5,
+    "Books": 5,
+    "Sports & Outdoors": 5,
+    "Home & Kitchen": 5,
+    "Grocery & Gourmet Food": 5,
+    "Tools & Home Improvement": 5,
+    "Electronics": 5,
+    "Health & Personal Care": 5,
+    "Toys & Games": 5,
+    "Pet Supplies": 5
+  },
+  "difficulty_balance": {
+    "easy": 25,
+    "hard": 25
+  },
+  "notes": [
+    "Every gold_path is a leaf path selected from the full hierarchy.",
+    "Hard records introduce adjacent-category, form-factor, packaging, or secondary-feature ambiguity.",
+    "The sample is stratified for coverage and is not proportional to branch population."
+  ]
+}

@@ -1,56 +1,17 @@
 # HIGS
 
-HIGS is a noise-aware framework for noisy interactive search. It jointly estimates worker ability, node difficulty, and task difficulty with an expectation-maximization procedure, and selects queries using information gain.
+This repository contains two implementations of HIGS:
 
-## Features
+1. **Core HIGS experiment**: noisy workers, response-time-aware EM estimation, shared anchors, and information-gain query selection.
+2. **LLM Multi-Agent Product Categorization**: Amazon product categorization.
 
-- Hierarchical target identification under noisy worker responses
-- Joint estimation of worker ability, node difficulty, and *task difficulty*
-- *Response-time-aware* EM optimization implemented with PyTorch
-- Information-gain-based adaptive node selection
-- *Shared anchor* queries for parameter estimation across tasks
-- Automatic *CUDA acceleration* with a CPU fallback
-
-## Repository Structure
-
-```text
-./
-├── data/
-│   ├── hierarchy.json
-│   └── test_set.json
-├── higs/
-│   ├── __init__.py
-│   ├── algorithm.py
-│   ├── config.py
-│   ├── em.py
-│   ├── io.py
-│   ├── models.py
-│   ├── runner.py
-│   ├── state.py
-│   └── tree.py
-├── .gitignore
-├── main.py
-├── README.md
-└── requirements.txt
-```
-
-The modules have the following responsibilities:
-
-- `higs/config.py`: default experiment configuration and data paths
-- `higs/io.py`: JSON loading and input validation
-- `higs/models.py`: labels and the sliding observation-window model
-- `higs/state.py`: ground truth, parameter estimates, metrics, and runtime state
-- `higs/tree.py`: hierarchy traversal, subtree probabilities, and anchor construction
-- `higs/em.py`: observation simulation and EM parameter estimation
-- `higs/algorithm.py`: query selection, posterior updates, and target inference
-- `higs/runner.py`: end-to-end experiment execution and reporting
-- `main.py`: command-line entry point
+The LLM case study is located in ./agent, and please refer to its README file.
 
 ## Requirements
 
-- Python 3.10 or later
-- NumPy 1.24 or later
-- PyTorch 2.0 or later
+- $\geq$ Python 3.10
+- $\geq$ NumPy 1.24
+- $\geq$ PyTorch 2.0
 
 The experiment can run on either CPU or GPU. If CUDA is available, the requested GPU is selected automatically; otherwise, HIGS falls back to CPU execution.
 

@@ -1,0 +1,34 @@
+{
+  "workers": [
+    {
+      "id": 0,
+      "name": "normal_worker_1",
+      "role": "normal",
+      "model_env": "HIGS_LLM_NORMAL_1_MODEL"
+    },
+    {
+      "id": 1,
+      "name": "normal_worker_2",
+      "role": "normal",
+      "model_env": "HIGS_LLM_NORMAL_2_MODEL"
+    },
+    {
+      "id": 2,
+      "name": "normal_worker_3",
+      "role": "normal",
+      "model_env": "HIGS_LLM_NORMAL_3_MODEL"
+    },
+    {
+      "id": 3,
+      "name": "spammer_worker",
+      "role": "spammer",
+      "model_env": "HIGS_LLM_SPAMMER_MODEL"
+    },
+    {
+      "id": 4,
+      "name": "adversarial_worker",
+      "role": "adversarial",
+      "model_env": "HIGS_LLM_ADVERSARIAL_MODEL"
+    }
+  ]
+}
