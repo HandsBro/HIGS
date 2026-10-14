@@ -3,9 +3,9 @@
 This repository contains two implementations of HIGS:
 
 1. **Core HIGS experiment**: noisy workers, response-time-aware EM estimation, shared anchors, and information-gain query selection.
-2. **LLM Multi-Agent Product Categorization**: Amazon product categorization.
+2. **Multi-Agent Product Categorization**: Amazon product categorization with HIGS.
 
-The LLM case study is located in ./agent, and please refer to its README file.
+The agent framework is located in ./agent, and please refer to its README.
 
 ## Requirements
 
